@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse through our collection of stunning travel destinations, luxury accommodations, and unforgettable experiences. Get inspired for your next adventure with Volaria.">
+    <meta name="keywords" content="travel gallery, vacation photos, luxury travel, destinations, Volaria gallery">
+    <meta name="author" content="Volaria">
+
+    <title>Gallery – Volaria Travel Experiences</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="container nav-container">
+                <div class="logo">
+                    <a href="/" aria-label="Volaria Home">
+                        <img src="images/logo-icon.png" alt="Volaria Logo" width="180" height="47">
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-menu" role="list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" class="btn-nav" aria-label="Book now">Book Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Gallery Hero Section -->
+        <section class="about-hero" style="background-image: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920');">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                <h1 class="hero-title">Gallery</h1>
+                <p class="hero-subtitle">Explore the world through our lens – inspiring destinations and unforgettable moments</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Filter Section -->
+        <section class="gallery-filter-section">
+            <div class="container">
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-globe"></i>
+                        All
+                    </button>
+                    <button class="filter-btn" data-filter="vacations">
+                        <i class="fas fa-umbrella-beach"></i>
+                        Vacations
+                    </button>
+                    <button class="filter-btn" data-filter="apartments">
+                        <i class="fas fa-building"></i>
+                        Apartments
+                    </button>
+                    <button class="filter-btn" data-filter="boats">
+                        <i class="fas fa-ship"></i>
+                        Boats & Yachts
+                    </button>
+                    <button class="filter-btn" data-filter="cruises">
+                        <i class="fas fa-anchor"></i>
+                        Cruises
+                    </button>
+                    <button class="filter-btn" data-filter="events">
+                        <i class="fas fa-champagne-glasses"></i>
+                        Events
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Grid Section -->
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Vacation Images -->
+                    <div class="gallery-item" data-category="vacations">
+                        <img src="images/vacations/dubai.jpg" alt="Dubai vacation destination" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Dubai</h3>
+                                <p>Luxury Desert Experience</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="vacations">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800" alt="Beach paradise vacation" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Maldives</h3>
+                                <p>Tropical Paradise</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="vacations">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800" alt="Paris vacation" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Paris</h3>
+                                <p>City of Romance</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Apartment Images -->
+                    <div class="gallery-item" data-category="apartments">
+                        <img src="images/apartments/1.jpg" alt="Luxury apartment interior" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Penthouse Suite</h3>
+                                <p>Lagos, Nigeria</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="apartments">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800" alt="Modern apartment living space" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Modern Loft</h3>
+                                <p>Barcelona, Spain</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="apartments">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800" alt="Beachfront apartment view" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Ocean View</h3>
+                                <p>Miami, USA</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Boat & Yacht Images -->
+                    <div class="gallery-item" data-category="boats">
+                        <img src="images/boats/boat.jpg" alt="Luxury yacht charter" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Luxury Yacht</h3>
+                                <p>Private Charter</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="boats">
+                        <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?w=800" alt="Sailboat on ocean" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Sailing Adventure</h3>
+                                <p>Mediterranean Sea</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="boats">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800" alt="Speed boat on water" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Speed Boat</h3>
+                                <p>Island Hopping</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cruise Images -->
+                    <div class="gallery-item" data-category="cruises">
+                        <img src="images/ball-hard/cruise-chill-party.jpg" alt="Cruise ship party" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Cruise Party</h3>
+                                <p>Caribbean Celebration</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cruises">
+                        <img src="https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=800" alt="Luxury cruise ship" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Luxury Liner</h3>
+                                <p>World Cruise</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cruises">
+                        <img src="https://images.unsplash.com/photo-1578932750294-f5075e85f44a?w=800" alt="Cruise ship at sunset" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Sunset Cruise</h3>
+                                <p>Mediterranean Journey</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Event Images -->
+                    <div class="gallery-item" data-category="events">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800" alt="Beach wedding event" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Beach Wedding</h3>
+                                <p>Destination Celebration</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events">
+                        <img src="https://images.unsplash.com/photo-1530023367847-a683933f4172?w=800" alt="Corporate yacht event" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Corporate Event</h3>
+                                <p>Yacht Party</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events">
+                        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800" alt="Birthday celebration" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Birthday Bash</h3>
+                                <p>Private Celebration</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Additional Mixed Content -->
+                    <div class="gallery-item" data-category="vacations">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800" alt="Mountain resort vacation" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Alpine Retreat</h3>
+                                <p>Switzerland</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="apartments">
+                        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=800" alt="City skyline apartment" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Sky Suite</h3>
+                                <p>New York City</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="boats">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" alt="Catamaran sailing" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Catamaran</h3>
+                                <p>Greek Islands</p>
+                            </div>
+                            <button class="gallery-view-btn" aria-label="View image">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="gallery-load-more">
+                    <button class="btn-primary" id="loadMoreBtn">
+                        <i class="fas fa-plus-circle"></i>
+                        Load More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="gallery-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Create Your Own Memories?</h2>
+                    <p>Let us help you plan an unforgettable experience</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn-primary">Get Started</a>
+                        <a href="services.html" class="btn-secondary btn-white">Explore Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Company Info -->
+                <div class="footer-column">
+                    <img src="images/logo-icon.png" alt="Volaria Logo" class="footer-logo" width="120">
+                    <p class="footer-description">Your gateway to unforgettable travel experiences. Curated vacations,
+                        luxury apartments, premium boat hires, and world-class cruises.</p>
+                    <div class="social-icons">
+                        <a href="https://facebook.com/volaria" aria-label="Follow us on Facebook" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com/@officialvolaria" aria-label="Follow us on Instagram" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com/volaria" aria-label="Follow us on Twitter" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/volaria" aria-label="Follow us on LinkedIn"
+                            target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul role="list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul role="list">
+                        <li><a href="#services">Vacation Packages</a></li>
+                        <li><a href="#services">Apartment Rentals</a></li>
+                        <li><a href="#services">Boat Hires</a></li>
+                        <li><a href="#services">Luxury Cruises</a></li>
+                        <li><a href="#services">Custom Itineraries</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul role="list" class="contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            Lagos, Nigeria
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            +234 916 137 3933
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            info@volaria.com
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            Mon-Fri: 9AM-6PM
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Volaria by <a class="ftcol"  href="https://ozmosisservices.ng">OzmosisWEB</a>.  All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="/privacy-policy">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="/terms-of-service">Terms of Service</a>
+                    <span>|</span>
+                    <a href="/cookie-policy">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+
+    <style>
+
+    </style>
+
+  
+</body>
+
+</html>
